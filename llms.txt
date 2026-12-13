@@ -1,0 +1,18 @@
+# UnlimitedBD Blender Resolve Bridge
+
+> Verify a rendered Blender media handoff and import a complete, hash-verified local image sequence into an explicitly selected Resolve project.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Flat numbered PNG or EXR sequence, first/last frame, exact trusted SHA-256 manifest, and optional operator-selected render directory.
+
+Outputs: Verified sequence manifest and optional Resolve ImportMedia request with StartIndex and EndIndex.
+
+Limits: No Blender or Resolve installation bundled. Import is an explicit mutation of the current Media Pool in a dedicated operator-approved scratch project; no editing of existing clips or production project. No color conversion, proxy sync or EXR decoding. Trusted stable directory and source files required. Max 1000 frames and 64 GiB total. No retry after ambiguous import.

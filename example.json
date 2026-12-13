@@ -1,0 +1,19 @@
+{
+  "project": "DemoProject",
+  "prefix": "frame-",
+  "extension": "png",
+  "first": 1,
+  "last": 2,
+  "frames": [
+    {
+      "index": 1,
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bytes": 12
+    },
+    {
+      "index": 2,
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "bytes": 15
+    }
+  ]
+}
